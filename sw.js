@@ -1,5 +1,5 @@
 // Laterani Study - Unified Service Worker (Isolated dichios Cache Prefix)
-const CACHE_NAME = 'hihi-dichios-v1.5-neobrutalism';
+const CACHE_NAME = 'hihi-dichios-v1.6-neobrutalism';
 const CACHE_PREFIX = 'hihi-dichios-';
 const STATIC_ASSETS = [
   './',
@@ -8,6 +8,7 @@ const STATIC_ASSETS = [
   './index.html',
   './hihi-phiquiz.css',
   './laterani-pwa.js',
+  './laterani-festive.js',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png'
