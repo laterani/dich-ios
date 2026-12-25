@@ -1,5 +1,5 @@
 // Laterani Study - Unified Service Worker (Isolated dichios Cache Prefix)
-const CACHE_NAME = 'hihi-dichios-v1.7-neobrutalism';
+const CACHE_NAME = 'hihi-dichios-v1.8-neobrutalism';
 const CACHE_PREFIX = 'hihi-dichios-';
 const STATIC_ASSETS = [
   './',
